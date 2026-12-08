@@ -2,7 +2,7 @@ import json,html,base64,os
 E=lambda s:html.escape(s,quote=False); EA=lambda s:html.escape(s,quote=True)
 T=json.load(open('../text.json')); U=json.load(open('../up/urls.json'))
 def u(n): return U['os003-serhou-guirassy-%s'%n]
-LOGO='data:image/svg+xml;base64,'+base64.b64encode(open('../up/os003-off-script-logo-pink.svg','rb').read()).decode()
+LOGO='https://cdn.prod.website-files.com/695fbd84a9d487b3531dc88b/6b1866d84efeea966de366d0_os003-off-script-logo-pink.svg'
 GIF='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
 PORT='(max-aspect-ratio: 1/1), (max-width: 767px)'; LAND='(min-aspect-ratio: 1001/1000) and (min-width: 768px)'
 L={
