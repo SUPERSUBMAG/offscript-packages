@@ -596,6 +596,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: Serhou Guirassy, Basis OS002-Struktur; Vorschau-Fotos. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.1",
+   "tag": "os003-1.0.1",
+   "lab_version": "1.0.1",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-SwIdm9j8p/wBJ5H/cZ6NPANJ6+3VqUYzUHaWXYWIO2MsYQ3iJb69l6f+mowZZ4u5",
+     "bytes": 10341
+    },
+    "issue.min.js": {
+     "sri": "sha384-OnNdSEdWJYm/3ENGxbL1ugC+RImWpkfM601RiO75M6uxzyXcTGryEZ1eWgFnh1e0",
+     "bytes": 16588
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Teaser-Abstand wie Titel-Abstand, groessere Pull-Quotes, Drift-Schutz; sonst wie 1.0.0. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
