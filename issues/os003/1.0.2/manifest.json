@@ -1,0 +1,28 @@
+{
+ "package": "os003@1.0.2",
+ "lab_version": "1.0.2",
+ "roots": [
+  "os003"
+ ],
+ "lab_only": {
+  "head": [],
+  "footer": []
+ },
+ "reading_hide": [
+  ".os003-hero__logo",
+  ".os003-hero__wcut",
+  ".os003-hero__cut",
+  ".os003-pq",
+  ".os003-film__btn",
+  ".os003-defs"
+ ],
+ "embed_limit": 9800,
+ "pre_paint": {
+  "class": [
+   "theme-dark"
+  ]
+ },
+ "pre_paint_quelle": "Navigation dunkel ab dem ersten Frame (Story ist dunkel, Marker data-theme=dark am Wurzelelement)",
+ "cdn_base": "https://cdn.jsdelivr.net/gh/SUPERSUBMAG/offscript-packages@{package}-{version}/packages/{package}/{version}/",
+ "lab_source": "Lab OS003 Guirassy (Artifact Version 15), Paketfassung ohne Regler; Story-HTML je Sprache (tools: /tmp os3/pkg/build.py)"
+}
