@@ -142,7 +142,7 @@ def build(l):
     o='<article class="os003" data-os003 data-theme="dark" lang="%s">\n'%l
     o+='<section class="os003-hero" aria-label="OFF SCRIPT 003 · Serhou Guirassy">\n<div class="os003-hero__stage">\n'
     o+='<picture><source media="%s" srcset="%s"><img class="os003-hero__w" src="%s" width="2212" height="1472" alt="%s" fetchpriority="high" decoding="async"></picture>\n'%(PORT,GIF,u('hero-desktop-v5'),EA(c['hero']))
-    o+='<picture><source media="%s" srcset="%s"><img class="os003-hero__w os003-hero__wcut" src="%s" width="2212" height="1472" alt="" aria-hidden="true" decoding="async"></picture>\n'%(PORT,GIF,u('hero-desktop-kopf-v6'))
+    o+='<picture><source media="%s" srcset="%s"><img class="os003-hero__w os003-hero__wcut" src="%s" width="2212" height="1472" alt="" aria-hidden="true" decoding="async"></picture>\n'%(PORT,GIF,u('hero-desktop-kopf-v7'))
     o+='<picture><source media="%s" srcset="%s"><img class="os003-hero__photo" src="%s" width="976" height="1468" alt="%s" fetchpriority="high" decoding="async"></picture>\n'%(LAND,GIF,u('hero-mobil-v3'),EA(c['hero']))
     o+='<picture><source media="%s" srcset="%s"><img class="os003-hero__photo os003-hero__cut" src="%s" width="976" height="1468" alt="" aria-hidden="true" decoding="async"></picture>\n'%(LAND,GIF,u('hero-mobil-kopf-v3'))
     o+='<img class="os003-hero__logo os003-fx" src="%s" width="5537" height="1243" alt="" aria-hidden="true">\n'%LOGO
