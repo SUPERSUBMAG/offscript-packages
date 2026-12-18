@@ -634,6 +634,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: Pull-Quotes mit unregelmaessig gesetzten Buchstaben (Variante B), Hero-Einblendung 1100 ms; sonst wie 1.0.1. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.3",
+   "tag": "os003-1.0.3",
+   "lab_version": "1.0.3",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-7XoFxKLLEhsCQkl0xAVUXk94kMo0M632Mu70zXwQaATHSbeLcCi5ADex31vFXRF1",
+     "bytes": 10470
+    },
+    "issue.min.js": {
+     "sri": "sha384-rQWvDvSAPY9hseftblBgLVHKMNXoTKqAM9m3q6fZOw/EJY8VA//qChrzGN3ptnoH",
+     "bytes": 16728
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Hero-Schriftzug mit gleichem Abstand links und rechts zur Person (neue Silhouette); sonst wie 1.0.2. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
