@@ -672,6 +672,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: neue Hero-Silhouette, dunkles Navigations-Dropdown, Footer im Story-Hintergrund; sonst wie 1.0.3. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.5",
+   "tag": "os003-1.0.5",
+   "lab_version": "1.0.5",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-UP3AGqW8vNLW8DW/JrH3C+gR7fzChQMaxwxdOh2Jyqd+94jhYDbZLzDhv2sH4H0s",
+     "bytes": 10860
+    },
+    "issue.min.js": {
+     "sri": "sha384-COJ049s71mjQKb+jRxxLnT9w1f2SQL2CaAiYRIEFIcqFXuA+0N5RbUbdMb63JTPk",
+     "bytes": 16716
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Hero-Schriftzug hoeher, naeher an Schulterhoehe; sonst wie 1.0.4. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
