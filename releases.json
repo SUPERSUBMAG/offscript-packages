@@ -710,6 +710,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: Tablet hochkant Hero-Foto hoeher; sonst wie 1.0.5. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.8",
+   "tag": "os003-1.0.8",
+   "lab_version": "1.0.8",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-N7kL+bwBk8hMjhqz35QAp5Bv/wRudCIa+hNoc/TJ/hNqx/0D81pxgQBPnmNBICdb",
+     "bytes": 11091
+    },
+    "issue.min.js": {
+     "sri": "sha384-KP9fwJoetTdPdlruwXr+F+BRr3meCIC8B9sab3hXZsA2JA1j0yEjA28Bn8lXyY8S",
+     "bytes": 17557
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Hero-Einblendeffekt entfernt, Logo scrollt mit bis kurz vor den Schriftzug; Handy-Schriftzug unterhalb des Kragens; sonst wie 1.0.6. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
