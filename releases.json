@@ -691,6 +691,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: Hero-Schriftzug hoeher, naeher an Schulterhoehe; sonst wie 1.0.4. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.6",
+   "tag": "os003-1.0.6",
+   "lab_version": "1.0.6",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-ywTra9B3HP34618YJ3rOWOMTKZ5GelQbeORleEjw9VLSe/DN0hS3aKKbAFKLKOkX",
+     "bytes": 11027
+    },
+    "issue.min.js": {
+     "sri": "sha384-lJKawRFpaT4C4YEtrYmT6Brs+klIelCtSQYJEhZaA1l6nAiPk3t7kg42coy4+nEP",
+     "bytes": 16716
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Tablet hochkant Hero-Foto hoeher; sonst wie 1.0.5. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
