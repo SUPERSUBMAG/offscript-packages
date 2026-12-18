@@ -729,6 +729,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: Hero-Einblendeffekt entfernt, Logo scrollt mit bis kurz vor den Schriftzug; Handy-Schriftzug unterhalb des Kragens; sonst wie 1.0.6. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.9",
+   "tag": "os003-1.0.9",
+   "lab_version": "1.0.9",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-1W05uzeTzYwTeD7k/Jcg5sDPGWu52Qxcd+GzUOp9lDwGUBr+jmJgFWTO2p58TJ+5",
+     "bytes": 10991
+    },
+    "issue.min.js": {
+     "sri": "sha384-XLyRgm3Zr88oqeJc3fGJwzzo9gg1DdphfWYgHNvgNFMAmQInDvAksnUi9rPDSL9r",
+     "bytes": 17557
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Freisteller-Ebenen uebernehmen die Rand-Ausblendung des Hero-Fotos (Logo scrollt sauber hinter der ganzen Person); sonst wie 1.0.8. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
