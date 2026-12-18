@@ -710,6 +710,25 @@
    },
    "loader": "1.3",
    "notes": "OFF SCRIPT 003: Tablet hochkant Hero-Foto hoeher; sonst wie 1.0.5. Paket enthaelt ausschliesslich Darstellungscode."
+  },
+  {
+   "issue": "os003",
+   "version": "1.0.7",
+   "tag": "os003-1.0.7",
+   "lab_version": "1.0.7",
+   "status": "staging-test",
+   "files": {
+    "issue.min.css": {
+     "sri": "sha384-YpRMHyMDDSQ6eKX+e+3gJhIZjd5s4ffNGp2M+ZNenab38gkRHmUM7wajM8o3WgOa",
+     "bytes": 11148
+    },
+    "issue.min.js": {
+     "sri": "sha384-78ZPOY1wDpwUph8v9sZzUwUWzayR8aNRoA1nOIDD2nCcmCyjB0Qpd6JwWfYD2R5U",
+     "bytes": 16716
+    }
+   },
+   "loader": "1.3",
+   "notes": "OFF SCRIPT 003: Handy-Hero Foto tiefer, Schriftzug naeher am Kragen; sonst wie 1.0.6. Paket enthaelt ausschliesslich Darstellungscode."
   }
  ]
 }
