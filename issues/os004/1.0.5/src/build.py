@@ -19,7 +19,7 @@ def pic(cut):
     return '<picture>'+s+img+'</picture>\n'
 PAIRS=[(('paar1-ball','Rosa Rückert hält einen Fußball vor einem weißen Vorhang'),('paar1-treppenhaus','Rosa Rückert steht in einem Treppenhaus, von oben fotografiert')),
        (('paar2-treppenhaus','Rosa Rückert im Treppenhaus, Schwarz-Weiß-Aufnahme von oben'),('paar2-kabine','Rosa Rückert in einer Kabine mit schwarzem Vorhang, ein Arm nach oben gestreckt')),
-       (('paar3-portraet','Rosa Rückert vor dunklem Hintergrund'),('paar3-ruecken','Rosa Rückert von hinten mit der Rückennummer 18'))]
+       (('paar3-sitzend','Rosa Rückert sitzt in weißer adidas-Jacke vor einem dunklen Vorhang'),('paar3-ruecken','Rosa Rückert von hinten mit der Rückennummer 18'))]
 def build():
     o='<article class="os004" data-os004 data-theme="dark" lang="de">\n'
     o+='<svg class="os004-defs" aria-hidden="true" focusable="false"><defs>'+FIL+'</defs></svg>\n'
