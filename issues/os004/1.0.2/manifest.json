@@ -1,0 +1,12 @@
+{
+ "package": "os004@1.0.2",
+ "lab_version": "1.0.2",
+ "roots": ["os004"],
+ "lab_only": {"head": [], "footer": []},
+ "reading_hide": [".os004-hero__logo", ".os004-hero__cut", ".os004-pq", ".os004-defs", ".os004-heat"],
+ "embed_limit": 9800,
+ "pre_paint": {"class": ["theme-dark"]},
+ "pre_paint_quelle": "Navigation dunkel ab dem ersten Frame (Story ist dunkel, Marker data-theme=dark am Wurzelelement)",
+ "cdn_base": "https://cdn.jsdelivr.net/gh/SUPERSUBMAG/offscript-packages@{package}-{version}/packages/{package}/{version}/",
+ "lab_source": "Vorschau /home/claude/os4/page (Rosa Rückert), Paketfassung namespaced os004; DE-Autorisierungsfassung"
+}
