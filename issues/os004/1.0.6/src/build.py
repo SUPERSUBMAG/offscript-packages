@@ -44,7 +44,7 @@ def build():
     o+='<footer class="os004-credits" aria-labelledby="os004-credits-h">\n<hr class="os004-credits__rule">\n<h2 class="os004-credits__h" id="os004-credits-h">Credits</h2>\n<div class="os004-credits__list">\n'
     o+='<ul class="os004-credits__line">'+it('Text & digitales Storytelling:','Adrian Kühnel','/de/autor/adrian-kuehnel',0)+it('Produktion & Konzept:','Marco Michalzik','https://www.instagram.com/easypeasy/',1)+'</ul>\n'
     o+='<ul class="os004-credits__line">'+it('Fotografie:','Semi Djebbi','https://www.instagram.com/semidje/',1)+it('Styling:','Furkan Göktekin','https://www.instagram.com/fffurky/',1)+'</ul>\n'
-    o+='<ul class="os004-credits__line"><li class="os004-credits__item"><span class="os004-credits__role">Hair &amp; Makeup:</span> <span class="os004-credits__tbd">[noch offen]</span></li><li class="os004-credits__item"><span class="os004-credits__role">Brand:</span> adidas</li></ul>\n</div>\n</footer>\n'
+    o+='<ul class="os004-credits__line"><li class="os004-credits__item"><span class="os004-credits__role">Brand:</span> adidas</li></ul>\n</div>\n</footer>\n'
     o+='<script>\n'+open(H+'/os004.js').read()+'</script>\n</article>'
     return o
 body=build()
