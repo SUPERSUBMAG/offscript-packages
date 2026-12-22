@@ -1,0 +1,123 @@
+<style>
+/* OFF SCRIPT 004 · Rosa Rückert – Struktur wie OS002/OS003 (Hero oben 0 unter der fixen Navbar), Wärmebild-Schrift, Logo nach OS002 (Tillman) */
+.os004{
+  --os004-sv:var(--ss-stable-vh,100svh);
+  --os004-bg:#191919;--os004-ink:#F2F0F0;--os004-mut:rgba(242,240,240,.62);--os004-pink:#F0559B;
+  --os004-nav:65px;--os004-col:698px;
+  --os004-f-display:"Druk Wide Bold","Druk Wide","Arial Black",sans-serif;
+  --os004-f-serif:"OS001 Instrument Serif","Instrument Serif",Georgia,serif;
+  --os004-f-text:"Inter 28 Pt","Inter",Arial,sans-serif;
+  position:relative;display:block;background:var(--os004-bg);color:var(--os004-ink);font-family:var(--os004-f-text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (max-width:1100px){.os004{--os004-nav:57px}}
+.os004 *,.os004 *::before,.os004 *::after{box-sizing:border-box}
+.os004 img{display:block;max-width:none}
+.os004 h1,.os004 h2,.os004 p,.os004 ul,.os004 li,.os004 figure{margin:0;padding:0;border:0}
+html.theme-dark .nav-section{background:var(--os004-navbg,#131313)!important}
+html.theme-dark .nav-mega{background:var(--os004-navbg,#131313);color:#fff;border-top-color:rgba(255,255,255,.12)}
+html.theme-dark .nav-panel{background:var(--os004-navbg,#131313);color:#fff}
+html.theme-dark .nav-dd-item,html.theme-dark .nav-dd-title{color:#fff}
+html.theme-dark [data-mega].is-mega-active{color:#fff!important}
+html.theme-dark .footer-section{background:#131313!important}
+.os004-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* Wärmebild-Schrift (Titel, Pull-Quotes, Hero-Name) */
+/* Bis das Skript den Wärmebild-Filter gesetzt hat, bleibt die Schrift unsichtbar (kein rotes Aufblitzen); fällt das Skript aus, erscheint sie nach 3 s in Pink */
+.os004 .os004-th{color:#F0559B;isolation:isolate;visibility:hidden;animation:os004-th-fb 0s linear 3s forwards}
+@keyframes os004-th-fb{to{visibility:visible}}
+.os004.os004-th-on .os004-th{color:#f00;visibility:visible;animation:none}
+.os004 .os004-title.os004-th,.os004 .os004-pq .os004-th{position:relative}
+.os004 .os004-hero__name>span{pointer-events:none}
+.os004 .os004-th{background:radial-gradient(circle closest-side,rgba(0,0,255,var(--ha,0)) 0%,rgba(0,0,255,calc(var(--ha,0)*.5)) 55%,rgba(0,0,255,0) 100%) no-repeat;background-size:calc(2.4em*var(--hs,1)) calc(2.4em*var(--hs,1));background-position:calc(var(--hx,-9em) - 1.2em*var(--hs,1)) calc(var(--hy,-9em) - 1.2em*var(--hs,1))}
+
+/* Hitzefläche um 1,3em größer als die Schrift (Radius der Kugel 1,2em): Kugel wird nie an einer Box gekappt; Layout bleibt durch Gegen-Margin unverändert */
+.os004 .os004-hero__name>span.os004-th{padding:1.3em;margin:-1.3em 0 0 -1.3em}
+.os004 .os004-title.os004-th{box-sizing:border-box;max-width:none;width:min(100% + 2.6em,1360px + 2.6em);margin-left:calc((100% - min(100% + 2.6em,1360px + 2.6em))/2);margin-right:auto;padding:1.3em calc(max(16px,env(safe-area-inset-left,0px)) + 1.3em);margin-top:calc(clamp(96px,12vw,170px) - 1.3em);margin-bottom:-1.3em}
+.os004 .os004-pq{display:flow-root}
+.os004 .os004-head .os004-teaser{position:relative;z-index:1}
+.os004 .os004-pq p.os004-th{padding:1.3em;margin:-1.3em}
+
+/* HERO – Logo nach OS002 (Malik Tillman), Person und Schriftzug je Breakpoint nach Editor-Werten */
+.os004 .os004-hero{position:relative;width:100%;height:100vh;height:var(--os004-sv);overflow:hidden;background:var(--os004-bg)}
+.os004 .os004-hero picture{display:contents}
+.os004 .os004-hero__bg,.os004 .os004-hero__cut{position:absolute;left:0;top:0;width:100%;height:auto;max-width:none}
+.os004 .os004-hero__bg{z-index:0}.os004 .os004-hero__cut{z-index:2;pointer-events:none}
+.os004 .os004-hero__logo{position:absolute;z-index:1;will-change:translate}
+.os004 .os004-hero__logo svg{display:block;width:100%;height:auto}
+.os004 .os004-hero__name{position:absolute;inset:0;margin:0;z-index:3;pointer-events:none;font-family:var(--os004-f-display);font-weight:700;line-height:.86}
+.os004 .os004-hero__name>span{position:absolute;white-space:nowrap;display:block;line-height:.86}
+.os004 .os004-hero{--g:calc(var(--os004-sv)*.03);--h:max(66.667vw,var(--os004-sv),calc((var(--os004-sv) - var(--os004-nav) - var(--g))/.86));--cw:calc(var(--h)*1.5);--ct:min(0px,calc(var(--os004-nav) + var(--g) - var(--h)*.14));--lw:min(calc(.74*max(100vw,calc(1.5*(var(--os004-sv) - 57px)))),80vw)}
+.os004 .os004-hero__logo{width:var(--lw);left:calc((100vw - var(--cw))/2 + max(16px,calc(var(--cw)*.476 - var(--lw)/2)));top:calc(var(--ct) + var(--h)*.14)}
+@media (max-width:767px),(max-aspect-ratio:4/5){
+ .os004 .os004-hero{--g:calc(var(--os004-sv)*.03);--d:0px;--h:max(150vw,calc(var(--os004-sv) - var(--d)));--cw:calc(var(--h)/1.5);--ct:max(min(0px,calc(var(--os004-nav) + var(--g) - var(--h)*.07)),calc(var(--os004-sv) - var(--h)))}
+ .os004 .os004-hero__logo{width:92vw;left:calc((100vw - var(--cw))/2 + var(--cw)*.49 - 46vw);top:calc(var(--ct) + min(calc(var(--h)*.07),calc(var(--os004-nav) + var(--g) - var(--ct))))}
+}
+@media (max-width:767px){.os004 .os004-hero{--g:calc(var(--os004-sv)*.02);--d:calc(var(--os004-sv)*.06)}}
+/* Handy & Tablet hoch: ein gemeinsames Koordinatensystem (Basis iPhone 15 Pro 393 / iPad hoch 820). --u = Pixel je Entwurfspixel:
+   normal breitengeführt; bei breiten/niedrigen Fenstern höhengeführt, damit der Schriftzug nie übers Gesicht rutscht. */
+@media (max-width:767px),(max-aspect-ratio:4/5){
+ .os004 .os004-hero__bg,.os004 .os004-hero__cut{left:calc(var(--fx) + var(--px)*var(--u));top:calc(var(--py)*var(--u));width:calc(var(--pw)*var(--u))}
+ .os004 .os004-hero__name>span{bottom:auto}
+ .os004 .os004-hero__first{left:calc(var(--fx) + var(--ax)*var(--u));top:max(calc(var(--face)*var(--u)),calc(var(--os004-sv) - var(--ab)*var(--u)))}
+ .os004 .os004-hero__last{left:calc(var(--fx) + var(--bx)*var(--u));top:calc(max(calc(var(--face)*var(--u)),calc(var(--os004-sv) - var(--ab)*var(--u))) + var(--dy)*var(--u))}
+ .os004 .os004-hero__name{font-size:calc(var(--fs)*var(--u))}
+}
+@media (max-width:767px){.os004 .os004-hero{--dw:393;--u:min(calc(100vw/393),calc(var(--os004-sv)/592));--fx:calc((100vw - 393*var(--u))/2);--px:-236.5;--py:-70.1;--pw:825.3;--fs:64.5;--ax:40.4;--bx:12.8;--ab:152.3;--dy:66.5;--face:375}}
+@media (min-width:768px) and (max-aspect-ratio:4/5){.os004 .os004-hero{--u:min(calc(100vw/820),calc(var(--os004-sv)/962));--fx:calc((100vw - 820*var(--u))/2);--px:-429.3;--py:-182.5;--pw:1622.6;--fs:117.7;--ax:31.9;--bx:94;--ab:272.2;--dy:113.8;--face:690}}
+@media (min-width:768px) and (min-aspect-ratio:801/1000) and (max-width:1279px){.os004 .os004-hero__name{font-size:6.5vw}.os004 .os004-hero__first{left:9.737vw;top:29.186vw}.os004 .os004-hero__last{left:58.788vw;top:29.186vw}}
+@media (min-width:1280px) and (min-aspect-ratio:801/1000){.os004 .os004-hero__name{font-size:6.5vw}.os004 .os004-hero__first{left:9.736vw;top:28.194vw}.os004 .os004-hero__last{left:58.785vw;top:28.194vw}}
+
+/* Titel + Teaser wie OS003 */
+.os004 .os004-title{font-family:var(--os004-f-display);font-weight:700;font-size:clamp(46px,10.6vw,172px);line-height:.98;text-align:center;margin:clamp(96px,12vw,170px) auto 0;padding:0 max(16px,env(safe-area-inset-left,0px));max-width:1360px;text-wrap:balance;letter-spacing:0;text-transform:none}
+.os004 .os004-teaser{font-family:var(--os004-f-serif);font-weight:400;font-size:clamp(26px,3vw,43px);line-height:1.18;text-align:center;max-width:963px;margin:clamp(28px,3.4vw,48px) auto;padding:0 max(16px,env(safe-area-inset-left,0px));text-wrap:balance;color:var(--os004-ink)}
+@media (max-width:767px){.os004 .os004-title{font-size:min(11vw,64px)}}
+/* Fließtext wie OS003 */
+.os004 .os004-col{max-width:var(--os004-col);margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.os004 .os004-p{margin:0 0 30px;font-family:var(--os004-f-text);font-weight:400;font-size:18px;line-height:30px;color:var(--os004-ink)}
+.os004 .os004-p[data-os004-drift]{will-change:transform}
+.os004 .os004-col>.os004-p:last-child{margin-bottom:0}
+@media (max-width:991px){.os004 .os004-p{font-size:17px;line-height:28px}}
+@media (max-width:767px){.os004 .os004-col{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.os004 .os004-p{font-size:16px;line-height:26px;margin-bottom:26px}}
+/* Pull-Quotes: Druk Wide mit Wärmebild */
+.os004 .os004-pq{margin:clamp(70px,7.5vw,104px) auto;max-width:1080px;padding:0 max(16px,env(safe-area-inset-left,0px));text-align:center;font-family:var(--os004-f-display);font-weight:700;font-size:clamp(34px,4.4vw,66px);line-height:1.02;text-wrap:balance}
+.os004 .os004-pq p{margin:0;font:inherit}
+/* Bildpaare: linkes Bild driftet beim Scrollen (wie Highsnobiety) */
+.os004 .os004-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:clamp(110px,15vw,240px) 0}
+.os004 .os004-pair__i img{display:block;width:100%;height:auto}
+.os004 .os004-pair__drift{will-change:transform}
+.os004 .os004-pair__i:nth-child(2){margin-top:clamp(40px,8vw,140px)}
+.os004 .os004-pair__stage{display:contents}
+/* Handy: Kartenstapel – der Stapel hält beim Scrollen an, das obere Foto wird nach oben weggezogen */
+@media (max-width:767px){
+ .os004 .os004-pair{display:block;--g:max(16px,env(safe-area-inset-left,0px));--sh:min(calc((100vw - 2*var(--g))*1.25),calc(var(--os004-sv) - var(--os004-nav) - 56px));height:calc(var(--sh)*2.3);margin:72px 0}
+ .os004 .os004-pair__stage{display:block;position:sticky;top:calc(var(--os004-nav) + 28px);height:var(--sh);width:calc(var(--sh)*.8);margin:0 auto}
+ .os004 .os004-pair__i{position:absolute;inset:0;margin:0!important;will-change:transform}
+ .os004 .os004-pair__i img{width:100%;height:100%;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+ .os004 .os004-pair__i:first-child{z-index:2}.os004 .os004-pair__i:nth-child(2){z-index:1;transform:scale(.92) translateY(14px)}
+}
+@media (max-width:767px) and (prefers-reduced-motion:reduce){
+ .os004 .os004-pair{height:auto}.os004 .os004-pair__stage{position:static;height:auto;width:auto;margin:0 16px;display:grid;gap:12px}
+ .os004 .os004-pair__i{position:static;transform:none!important}.os004 .os004-pair__i img{height:auto}
+}
+/* Credits wie OS003 */
+.os004 .os004-credits{padding:clamp(80px,8.9vw,128px) 0 153.6px;text-align:center}
+.os004 .os004-credits__rule{border:0;border-top:1px solid rgba(128,128,128,.45);width:calc(100% - 32px);margin:0 auto;height:0}
+@media (min-width:768px){.os004 .os004-credits__rule{width:min(1145px,80vw)}}
+.os004 .os004-credits__h{font-family:var(--os004-f-display);font-weight:700;font-size:26px;line-height:1;letter-spacing:.02em;text-transform:uppercase;margin:56px 0 0;color:var(--os004-ink)}
+.os004 .os004-credits__list{display:grid;gap:12px;max-width:1040px;margin:40px auto 0;font-family:var(--os004-f-text);font-size:17px;line-height:26px;color:var(--os004-ink)}
+.os004 .os004-credits__line{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 51.84px;margin:0;padding:0;list-style:none}
+.os004 .os004-credits__item{list-style:none;margin:0;padding:0}
+.os004-credits__role{opacity:.62}
+.os004 .os004-credits__link{color:inherit;text-decoration:none}
+.os004 .os004-credits__link:hover{text-decoration:underline;text-underline-offset:3px}
+.os004 .os004-credits__tbd{color:var(--os004-pink)}
+@media (max-width:767px){.os004 .os004-credits__h{font-size:20px;margin-top:40px}.os004 .os004-credits__list{gap:10px;margin-top:28px;font-size:15px;line-height:22px;padding:0 16px}.os004 .os004-credits__line{flex-direction:column;gap:10px}}
+/* Scrollbalken an der Navbar (wie OS002/OS003), Farbe Rosa-Pink */
+.os-progress{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:transparent!important;z-index:99999;pointer-events:none}
+.os-progress__bar{width:0;height:100%;background-color:var(--os-progress-fill,#fff);will-change:width}
+body.has-mega-open .os-progress{opacity:0!important;visibility:hidden!important}
+html.os-pkg-failed .os-progress{display:none!important}
+:root{--os-progress-fill:#F0559B}
+@media (prefers-reduced-motion:reduce){.os004 .os004-hero__logo,.os004 .os004-p,.os004 .os004-pair__drift{transform:none!important;translate:none!important}}
+
+.os004 a.os004-tag{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+</style>
