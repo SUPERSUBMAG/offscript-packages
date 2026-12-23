@@ -1,0 +1,29 @@
+{
+ "package": "os004@1.0.10",
+ "mode": "cdn",
+ "cdn_base": "https://cdn.jsdelivr.net/gh/SUPERSUBMAG/offscript-packages@os004-1.0.10/packages/os004/1.0.10/",
+ "start_chunks": 1,
+ "roundtrip_identisch": true,
+ "chunks": 3,
+ "chunk_max": 8452,
+ "chunk_sizes": [
+  1008,
+  8434,
+  8452
+ ],
+ "limit": 9800,
+ "wrapper": 1,
+ "css_bytes": 12425,
+ "js_bytes": 10861,
+ "styles": 1,
+ "skripte_pre": 0,
+ "skripte_main": 1,
+ "daten": [],
+ "preloads": 0,
+ "rt_zeichen": 18261,
+ "vgwort": "https://vg05.met.vgwort.de/na/8faf2d264fd345219ad263aa4c482447",
+ "sri": {
+  "css": "sha384-YBZ5AK+oM2je9Ck5thXiKPSrozVf93Mbj2SWFdsbhBgvBFoGH6ai1AthJvJgMIEN",
+  "js": "sha384-sd1oM9oFVx7GPIOeFkqu3IINCB6QsWK+0H45WVw9VPuyG6xQo+NLMXgYqnEFhQ4H"
+ }
+}
